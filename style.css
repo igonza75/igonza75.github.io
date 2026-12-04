@@ -1,4 +1,3 @@
-
 /* General Styles */
 * {
     box-sizing: border-box;
@@ -11,7 +10,6 @@ body {
     color: #321d23;
     font-family: Verdana, Geneva, sans-serif;
 }
-
 
 /* Header */
 .site-header {
@@ -31,7 +29,6 @@ body {
     font-size: 0.9rem;
     color: #e8c6c2;
 }
-
 
 /* Main Window */
 .desktop {
@@ -80,7 +77,6 @@ body {
 .window-content {
     padding: 30px;
 }
-
 
 /* Music Player */
 .player-screen {
@@ -326,5 +322,153 @@ body {
 
     .collection-table {
         font-size: 0.8rem;
+    }
+}
+
+/* Scrollable Record Collection */
+.collection-scroll {
+    max-height: 500px;
+    overflow: auto;
+    border: 1px solid #c9a999;
+    border-radius: 5px;
+    margin: 16px 0 22px;
+}
+
+.collection-scroll .collection-table {
+    margin: 0;
+}
+
+.collection-scroll th {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.collection-scroll td:last-child {
+    white-space: nowrap;
+}
+
+
+/* Recommended Albums */
+.album-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.recommendation-cover {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 12px;
+}
+
+.album-genre {
+    color: #765c5c;
+    font-style: italic;
+}
+
+.album-list .record-card p {
+    margin-bottom: 10px;
+}
+
+/* Album Recommendation Form */
+.recommendation-form {
+    background: #fff7eb;
+    border: 1px solid #c9a999;
+    border-radius: 5px;
+    padding: 20px;
+    margin: 24px 0;
+}
+
+.recommendation-form h3 {
+    color: #6d2835;
+    margin-top: 0;
+}
+
+.recommendation-form label {
+    display: block;
+    font-weight: bold;
+    margin: 14px 0 6px;
+}
+
+.recommendation-form input,
+.recommendation-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #c9a999;
+    border-radius: 4px;
+    background: #fffaf3;
+    font: inherit;
+    box-sizing: border-box;
+}
+
+.recommendation-form textarea {
+    resize: vertical;
+}
+
+.recommendation-form button {
+    background: #8d3440;
+    color: #fff7eb;
+    border: 1px solid #642735;
+    border-radius: 4px;
+    padding: 12px 18px;
+    margin-top: 16px;
+    font: inherit;
+    cursor: pointer;
+}
+
+.recommendation-form button:hover {
+    background: #642735;
+}
+
+@media (max-width: 650px) {
+    .album-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (min-width: 651px) {
+    .album-list > .record-card:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+        width: calc(50% - 10px);
+        justify-self: center;
+        box-sizing: border-box;
+    }
+}
+
+/* Why Physical Music Page */
+.physical-content .record-card {
+    margin-bottom: 20px;
+}
+
+.physical-content .record-card p {
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.record-video {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 20px auto;
+    border: 2px solid #c9a999;
+    border-radius: 5px;
+    background: #000;
+}
+
+.physical-content a {
+    color: #8d3440;
+    font-weight: bold;
+}
+
+/* Recommended Artists */
+.artist-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 650px) {
+    .artist-list {
+        grid-template-columns: 1fr;
     }
 }

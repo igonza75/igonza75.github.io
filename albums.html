@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Recommended Albums on Sounds off the Shelf.">
+    <title>Sounds off the Shelf | Recommended Albums</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1>Sounds off the Shelf</h1>
+        <p>A little corner of the internet for music lovers.</p>
+    </header>
+    <main class="desktop">
+        <section class="window" aria-labelledby="window-title">
+            <div class="title-bar">
+                <span id="window-title">Sounds off the Shelf — Recommended Albums</span>
+                <a class="close-button" href="index.html" aria-label="Close and return to homepage">×</a>
+            </div>
+            <div class="window-content">
+                <h2 class="page-heading">Recommended Albums</h2>
+                <p class="page-intro">Here are five albums I would recommend to anyone looking for something new to listen to. These albums span a variety of genres and are a great representation of the different kinds of music I enjoy.</p>
+                <div class="record-list album-list">
+                    <article class="record-card">
+                        <img class="recommendation-cover" src="images/bury-the-key.jpeg" alt="Cover artwork for Bury the Key by TOPS">
+                        <h3>Bury the Key</h3>
+                        <p><strong>TOPS</strong></p>
+                        <p class="album-genre">Indie pop / Synth-pop</p>
+                        <p>One of the things I really appreciate about Bury the Key is how willing TOPS is to step outside of their comfort zone. While the album still contains a lot of the dreamy, poppy elements that make their music so enjoyable, it also incorporates elements of rock and heavier guitar work that give it a slightly different identity from their previous projects. I think it's a great example of a band experimenting with their sound without losing what made them appealing in the first place. If you're a fan of indie pop but want something with a little more bite to it, I'd highly recommend giving this album a listen.</p>
+                    </article>
+                    <article class="record-card">
+                        <img class="recommendation-cover" src="images/oncle-jazz.jpeg" alt="Cover artwork for Oncle Jazz by Men I Trust">
+                        <h3>Oncle Jazz</h3>
+                        <p><strong>Men I Trust</strong></p>
+                        <p class="album-genre">Dream pop / Indie pop</p>
+                        <p>Oncle Jazz contains a lot of what I would consider Men I Trust's trademark songs, and for good reason. Songs like "Show Me How," "Numb," and "Tailwhip" perfectly capture what makes the band's sound so recognizable. Between the incredibly groovy basslines, dreamy vocals, and laid-back production, there's something about this album that makes it incredibly easy to return to. Despite being a pretty lengthy album, it never feels like it overstays its welcome. If you've never listened to Men I Trust before, I genuinely don't think there's a better starting point than Oncle Jazz.</p>
+                    </article>
+                    <article class="record-card">
+                        <img class="recommendation-cover" src="images/why-lawd.jpg" alt="Cover artwork for Why Lawd? by NxWorries">
+                        <h3>Why Lawd?</h3>
+                        <p><strong>NxWorries</strong></p>
+                        <p class="album-genre">Hip-hop / Neo-soul / R&B</p>
+                        <p>Why Lawd? was easily my favorite album to come out in 2024. For those unfamiliar with NxWorries, the group consists of Anderson .Paak and producer Knxwledge, two artists whose respective styles complement each other incredibly well. This album also has one of the craziest feature lists I've seen in a while, with appearances from Thundercat, Earl Sweatshirt, Snoop Dogg, H.E.R., Charlie Wilson, and even Dave Chappelle. What's most impressive to me is how naturally all of these features fit into the album. Despite bringing together artists with such different sounds, the entire project feels incredibly cohesive. Knxwledge's sample-heavy production paired with Anderson .Paak's soulful vocals makes for an album I'd recommend to just about anyone who enjoys hip-hop or R&B.</p>
+                    </article>
+                    <article class="record-card">
+                        <img class="recommendation-cover" src="images/emotional-junglist.jpeg" alt="Cover artwork for Emotional Junglist by Nia Archives">
+                        <h3>Emotional Junglist</h3>
+                        <p><strong>Nia Archives</strong></p>
+                        <p class="album-genre">Jungle / Drum and bass</p>
+                        <p>One of the things I admire most about Nia Archives is her role in bringing jungle music back into the public eye. With the release of Emotional Junglist in 2026, she continues to introduce the genre to a newer generation of listeners while experimenting with what jungle music can sound like. The album combines the fast-paced breakbeats that define the genre with elements of indie rock, pop, and R&B. What I find particularly interesting is how she's able to make music that is both incredibly energetic and emotionally vulnerable at the same time. If you've never really explored jungle or drum and bass, I think Nia Archives is a great artist to start with.</p>
+                    </article>
+                    <article class="record-card">
+                        <img class="recommendation-cover" src="images/melancholy-hopeful.jpg" alt="Cover artwork for Melancholy Hopeful by Marcus D">
+                        <h3>Melancholy Hopeful</h3>
+                        <p><strong>Marcus D</strong></p>
+                        <p class="album-genre">Jazz-hop / Hip-hop</p>
+                        <p>As someone who loves Nujabes' music, this is an album I would highly recommend to anyone looking for more music with a similar sound. Nujabes was a huge influence on Marcus D, and you can really hear it throughout the album's jazz-inspired production, piano melodies, and hip-hop beats. The album even features several of Nujabes' frequent collaborators, such as Cise Star, Shing02, and Substantial. Despite those similarities, Marcus D still manages to establish a sound of his own. I also think the title Melancholy Hopeful perfectly captures the feeling of the album, as there's something simultaneously comforting and bittersweet about its production.</p>
+                    </article>
+                </div>
+                <form class="recommendation-form" action="#" method="get">
+                    <h3>Recommend Me an Album!</h3>
+                    <p>I'm always looking for new music. What should I listen to next?</p>
+                    <p>This is a demonstration form and does not send recommendations to me.</p>
+                    <label for="name">Your name</label>
+                    <input type="text" id="name" name="name" required>
+                    <label for="artist">Artist</label>
+                    <input type="text" id="artist" name="artist" required>
+                    <label for="album">Album</label>
+                    <input type="text" id="album" name="album" required>
+                    <label for="reason">Why do you recommend it?</label>
+                    <textarea id="reason" name="reason" rows="4" required></textarea>
+                    <button type="submit">Submit Recommendation</button>
+                </form>
+                <p><a class="back-link" href="index.html">← Back to Home</a></p>
+            </div>
+            <div class="status-bar">Recommended Albums · Sounds off the Shelf</div>
+        </section>
+    </main>
+    <footer class="site-footer"><p>© 2026 Sounds off the Shelf · Made for CIS 300</p></footer>
+</body>
+</html>
